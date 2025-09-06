@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Pizzería</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <main class="app-container">
+        <header class="app-header">
+            <div class="top-bar">
+                <span>09:00</span>
+                <div class="status-icons">
+                    <span>📶</span>
+                    <span>🔋</span>
+                </div>
+            </div>
+            <div class="menu-title">
+                <h1>Menu</h1>
+                <div class="hamburger-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </header>
+
+        <section class="categories">
+            <div class="category-card active">
+                <img src="images/pizza-icon.png" alt="Pizza Icon">
+                <span>Pizza</span>
+            </div>
+            <div class="category-card">
+                <img src="images/drinks-icon.png" alt="Drinks Icon">
+                <span>Bebidas</span>
+            </div>
+        </section>
+
+        <section class="tabs">
+            <h2 class="tab active">Las Mejores Pizzas</h2>
+            <h2 class="tab">Precio Especial</h2>
+        </section>
+
+        <div class="pizza-grid">
+            <div class="pizza-card">
+                <div class="add-button">+</div>
+                <img src="images/peperoni.jpg" alt="Pizza Peperoni">
+                <h3>Pizza Peperoni</h3>
+                <p class="price">Q75.00</p>
+            </div>
+            <div class="pizza-card">
+                <div class="add-button">+</div>
+                <img src="images/margarita.jpg" alt="Pizza Margarita">
+                <h3>Pizza Margarita</h3>
+                <p class="price">Q70.00</p>
+            </div>
+        </div>
+
+        <section class="additives">
+            <h3>+Ingredientes:</h3>
+            <div class="additives-list">
+                <div class="additive-item" data-name="Mushrooms">
+                    <div class="add-button-small">+</div>
+                    <img src="images/add-mushroom.png" alt="Mushrooms">
+                    <div class="additive-details">
+                        <p>Agregar Hongos</p>
+                        <p class="additive-price">Q5.00</p>
+                    </div>
+                </div>
+                <div class="additive-item selected" data-name="Salami">
+                    <div class="remove-button-small">×</div>
+                    <img src="images/add-salami.png" alt="Salami">
+                    <div class="additive-details">
+                        <p>Agregar Salami</p>
+                        <p class="additive-price">Q5.00</p>
+                    </div>
+                </div>
+                <div class="additive-item" data-name="Olives">
+                    <div class="add-button-small">+</div>
+                    <img src="images/add-queso.png" alt="Queso">
+                    <div class="additive-details">
+                        <p>Agregar Queso</p>
+                        <p class="additive-price">Q5.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <a href="pedido.html" class="view-order-button">
+            Ver Pedido (<span id="cart-count">0</span>)
+        </a>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
